@@ -30,8 +30,8 @@
 		<li IfModActive="oblitus.housekeeperassistancecat">1.4/ModCompat/HousekeeperAssistanceCat</li>
 		<li IfModActive="onyxae.dragonsdescent">1.4/ModCompat/OttersHoldHands/DragonsDescent</li>
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.4/ModCompat/Pawnmorpher</li>
-		<li IfModActive="Rihlsul.AlbinoFluffy">1.4/ModCompat/Rihlsul/AlbinoFluffy</li>
-		<li IfModActive="Rihlsul.BigFluffy">1.4/ModCompat/Rihlsul/BigFluffy</li>
+		<li IfModActive="Rihlsul.AlbinoFluffies">1.4/ModCompat/Rihlsul/AlbinoFluffy</li>
+		<li IfModActive="Rihlsul.BigFluffies">1.4/ModCompat/Rihlsul/BigFluffy</li>
 	</v1.4>
 	<v1.5>
 		<li>/</li>
@@ -68,10 +68,10 @@
 		<li IfModActive="el.kenshifauna">1.5/ModCompat/KenshiFauna</li>
 		<li IfModActive="abrolo.grimstone.beasts">1.5/ModCompat/GrimstoneBeasts</li>
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.5/ModCompat/Pawnmorpher</li>
-		<li IfModActive="Rihlsul.AlbinoFluffy">1.5/ModCompat/Rihlsul/AlbinoFluffy</li>
-		<li IfModActive="Rihlsul.BigFluffy">1.5/ModCompat/Rihlsul/BigFluffy</li>
+		<li IfModActive="Rihlsul.AlbinoFluffies">1.5/ModCompat/Rihlsul/AlbinoFluffy</li>
+		<li IfModActive="Rihlsul.BigFluffies">1.5/ModCompat/Rihlsul/BigFluffy</li>
 	  </v1.5>
-	<v1.6>
+	  <v1.6>
 		<li>/</li>
 		<li>1.6</li>
         <li IfModActive="automatic.bionicicons">1.6/ModCompat/BionicIcons</li>
@@ -107,10 +107,54 @@
 		<li IfModActive="abrolo.grimstone.beasts">1.6/ModCompat/GrimstoneBeasts</li>
 		<li IfModActive="spino.megafauna">1.6/ModCompat/Megafauna</li>
 		<li IfModActive="tachyonite.pawnmorpherpublic">1.6/ModCompat/Pawnmorpher</li>
-		<li IfModActive="Rihlsul.AlbinoFluffy">1.6/ModCompat/Rihlsul/AlbinoFluffy</li>
-		<li IfModActive="Rihlsul.BigFluffy">1.6/ModCompat/Rihlsul/BigFluffy</li>
+		<li IfModActive="Rihlsul.AlbinoFluffies">1.6/ModCompat/Rihlsul/AlbinoFluffy</li>
+		<li IfModActive="Rihlsul.BigFluffies">1.6/ModCompat/Rihlsul/BigFluffy</li>
 		<li IfModActive="BiomesTeam.BiomesCore">1.6/ModCompat/Biomes/Core</li>
 		<li IfModActive="BiomesTeam.BiomesPrehistoric">1.6/ModCompat/Biomes/Prehistoric</li>
 		<li IfModActive="BiomesTeam.Oasis">1.6/ModCompat/Biomes/Oasis</li>
 	  </v1.6>
+</loadFolders>
+	  </v1.6>
+	  <v1.7>
+		<li>/</li>
+		<li>1.7</li>
+        <li IfModActive="automatic.bionicicons">1.7/ModCompat/BionicIcons</li>
+		<li IfModActive="imranfish.xmlextensions">1.7/ModCompat/XMLExtentions</li>
+		<li IfModActive="vat.epoeforked">1.7/ModCompat/EPOE-Forked</li>
+		<li IfModActive="vat.epoeforked,mse2.core">1.7/ModCompat/CommonSubparts</li>
+		<li IfModNotActive="mse2.core">1.7/MSE2_Custom_Operations</li>
+		<li IfModActive="mse2.core">1.7/ModCompat/MSE2</li>
+		<li IfModActive="regrowth.botr.core">1.7/ModCompat/ReGrowth/Core</li>
+		<li IfModActive="regrowth.botr.boilingforest">1.7/ModCompat/ReGrowth/Boiling</li>
+		<li IfModActive="regrowth.botr.extinctanimalspack">1.7/ModCompat/ReGrowth/Extinct</li>
+		<li IfModActive="regrowth.botr.wastelands">1.7/ModCompat/ReGrowth/Wasteland</li>
+		<li IfModActive="vanillaexpanded.vanillaanimalsexpanded">1.7/ModCompat/VAE/Core</li>
+		<li IfModActive="vanillaexpanded.vaeendandext">1.7/ModCompat/VAE/Endangered</li>
+		<li IfModActive="vanillaexpanded.vaeroy">1.7/ModCompat/VAE/Royal</li>
+		<li IfModActive="vanillaexpanded.vaewaste">1.7/ModCompat/VAE/Waste</li>
+		<li IfModActive="ACPteam.ACPVanillaStyle">1.7/ModCompat/AnimalCollabProject</li>
+        <li IfModActive="Scurvyez.StevesLoons">1.7/ModCompat/StevesLoons</li>
+		<li IfModActive="Erin.FFAnimals">1.7/ModCompat/Erin/FinalFantasyAnimals</li>
+		<li IfModActive="Erin.AzaphraeBiotech">1.7/ModCompat/Erin/AzaphraeBiotech</li>
+		<li IfModActive="Erin.LizzardDoggo">1.7/ModCompat/Erin/LizardDoggo</li>
+		<li IfModActive="Erin.Ferret">1.7/ModCompat/Erin/FriendlyFerrets</li>
+		<li IfModActive="Erin.Mountain">1.7/ModCompat/Erin/MountainAnimals</li>
+		<li IfModActive="Erin.Palamutes">1.7/ModCompat/Erin/Palamutes</li>
+		<li IfModActive="Erin.Valheim.Creatures">1.7/ModCompat/Erin/ValheimCreatures</li>
+		<li IfModActive="Erin.Wildlife">1.7/ModCompat/Erin/Wildlife</li>
+		<li IfModActive="oblitus.housekeeperassistancecat">1.7/ModCompat/HousekeeperAssistanceCat</li>
+		<li IfModActive="Maximilian.MoreThrumbos">1.7/ModCompat/MoreThrumbos_Max</li>
+		<li IfModActive="Mlie.MoreThrumbos">1.7/ModCompat/MoreThrumbos_Mlie</li>
+		<li IfModActive="spincrus.dinosauria">1.7/ModCompat/Dinosauria</li>
+		<li IfModActive="choosechee.anomalyallies">1.7/ModCompat/ChimeraCreation</li>
+		<li IfModActive="el.kenshifauna">1.7/ModCompat/KenshiFauna</li>
+		<li IfModActive="abrolo.grimstone.beasts">1.7/ModCompat/GrimstoneBeasts</li>
+		<li IfModActive="spino.megafauna">1.7/ModCompat/Megafauna</li>
+		<li IfModActive="tachyonite.pawnmorpherpublic">1.7/ModCompat/Pawnmorpher</li>
+		<li IfModActive="Rihlsul.AlbinoFluffies">1.7/ModCompat/Rihlsul/AlbinoFluffy</li>
+		<li IfModActive="Rihlsul.BigFluffies">1.7/ModCompat/Rihlsul/BigFluffy</li>      
+		<li IfModActive="BiomesTeam.BiomesCore">1.7/ModCompat/Biomes/Core</li>
+		<li IfModActive="BiomesTeam.BiomesPrehistoric">1.7/ModCompat/Biomes/Prehistoric</li>
+		<li IfModActive="BiomesTeam.Oasis">1.7/ModCompat/Biomes/Oasis</li>
+	  </v1.7>
 </loadFolders>
